@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Delivery</title>
+</head>
+<body>
+
+    <h1>Welcome to Food Delivery</h1>
+    <h2>Our Food Menu</h2>
+
+    {% for food in foods %}
+
+        <h3>{{ food.food_name }}</h3>
+        <p>Restaurant: {{ food.restaurant }}</p>
+        <p>Price: ₹{{ food.price }}</p>
+        <p>Category: {{ food.category }}</p>
+
+        {% if food.availability %}
+            <p>Available</p>
+        {% else %}
+            <p>Not Available</p>
+        {% endif %}
+
+        <hr>
+
+    {% endfor %}
+
+</body>
+</html>
