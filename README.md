@@ -2,7 +2,7 @@
 ## Date: 
 
 ## AIM
-To develop a Django Application to store and retrieve data from a Vehicle Service Database platform using Object Relational Mapping(ORM).
+To develop a Django Application to store and retrieve data from a food delivery  Database platform using Object Relational Mapping(ORM).
 
 ## DESIGN STEPS
 
@@ -58,4 +58,4 @@ class FoodItems(models.Model):
 
 
 ## RESULT
-Thus the program for creating vehicle service Database using ORM hss been executed successfully.
+Thus the program for creating food delivery Database using ORM hss been executed successfully.
