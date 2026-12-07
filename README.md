@@ -31,11 +31,30 @@ Apply the migration files of the created app to the database
 Execute Django admin using localhost and create details for 10 entries
 
 ## PROGRAM
+```
+admin.py
+from django.contrib import admin
+from .models import FoodItems
 
+admin.site.register(FoodItems)
+from django.db import models
+
+models.py
+class FoodItems(models.Model):
+
+    food_name = models.CharField(max_length=100)
+    restaurant = models.CharField(max_length=100)
+    price = models.IntegerField()
+    category = models.CharField(max_length=50)
+    availability = models.BooleanField(default=True)
+
+    def __str__(self):
+        return self.food_name# Create your models here.
+```
 
 
 ## OUTPUT
-
+![alt text](<Screenshot 2026-12-03 071202.png>)
 
 
 ## RESULT
